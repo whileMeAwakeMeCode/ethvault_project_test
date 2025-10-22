@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-  "dev": "concurrently \"npm run backend\" \"next dev\"",
+  "dev": "concurrently --raw \"npm run backend\" \"next dev\"",
   "backend": "cd backend && node index.js",
   "start": "concurrently \"npm run backend\" \"next dev\""
   },
